@@ -8,7 +8,7 @@
 
 <p align="center"><strong>Select the demonstrations that improve your driving policy.</strong></p>
 
-<p><strong>🎉PAD is accpeted by AAAI 2027!</strong></p>
+<p align="center"><strong>🎉PAD is accpeted by AAAI 2027!</strong></p>
 
 <p align="center">
 <a href="https://perfectxu88.github.io/">Chengkai Xu</a><sup>1</sup>, Yicheng Guo<sup>1</sup>,<br>
